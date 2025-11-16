@@ -1,0 +1,85 @@
+.wrapper {
+  width: 100%;
+  background-color: var(--bg-primary, #000000);
+  padding: 200px 20px;
+  color: var(--text-primary, #ffffff);
+  position: relative;
+  z-index: 1;
+}
+
+.quoteContainer {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 80px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quoteContent {
+  position: relative;
+  z-index: 1;
+}
+
+.quoteMark {
+  position: absolute;
+  font-family: Georgia, serif;
+  font-size: 300px;
+  color: rgba(255, 255, 255, 0.1);
+  line-height: 1;
+  z-index: 0;
+  top: -30px;
+  left: 0;
+  user-select: none;
+  opacity: 0.5;
+}
+
+.quoteMarkRight {
+  left: auto;
+  right: 0;
+  transform: rotate(180deg);
+  top: auto;
+  bottom: -50px;
+}
+
+.quote {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.6;
+  color: var(--text-primary, #ffffff);
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.red {
+  color: var(--accent, #ffffff);
+  font-weight: 800;
+}
+
+.author {
+  font-size: 16px;
+  color: var(--text-secondary, #cccccc);
+  font-weight: 400;
+  margin-top: 10px;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  .quote {
+    font-size: 22px;
+    padding: 0 10px;
+  }
+  
+  .quoteMark {
+    font-size: 200px;
+    top: -20px;
+  }
+  
+  .quoteMarkRight {
+    bottom: -30px;
+  }
+}
